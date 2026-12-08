@@ -5,11 +5,8 @@ updates:
     schedule:
       interval: monthly
     groups:
-      microsoft-extensions:
-        patterns: ["Microsoft.Extensions.*"]
-        update-types: ["patch"]
-      test-packages:
-        patterns: ["xunit*", "Moq", "Verify.*", "Microsoft.NET.Test.Sdk"]
+      nuget-all:
+        patterns: ["*"]
     ignore:
       # Last Razor compiler published to NuGet, see RazorLight.csproj
       - dependency-name: "Microsoft.AspNetCore.Mvc.Razor.Extensions"
